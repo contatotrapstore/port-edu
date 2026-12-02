@@ -13,7 +13,9 @@ const securityHeaders = [
  * pelos módulos "@site/*"; sem a variável, todos apontam para um módulo vazio
  * e nenhuma rota atual empacota CSS, fonte ou código do site novo.
  */
-const newSite = process.env.EDH_NEW_SITE === "1";
+// 02/12/2026: o site clássico voltou a ser o padrão, a pedido do Eduardo. A chave mudou de nome
+// para a variável antiga (EDH_NEW_SITE=1), que continua na Vercel, não religar o site novo sozinha.
+const newSite = process.env.EDH_SITE === "novo";
 const off = "./src/components/redesign/site/off.ts";
 const siteModules: Record<string, string> = {
   "@site/home": "./src/components/redesign/BrandHome.tsx",

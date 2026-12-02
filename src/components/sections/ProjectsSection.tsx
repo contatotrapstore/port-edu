@@ -31,10 +31,11 @@ export default function ProjectsSection({
   const { projects: allProjects } = getContent(locale);
   // Lista editorial mostra os destaques; o restante do portfólio vai para a
   // grade de arquivo logo abaixo (carouselIdx indexa apenas os destaques).
-  const featuredIds = ["mudapaisagens", "passagenseuropa", "clinafy", "pace", "neuroialab", "revix"];
+  const featuredIds = ["rei", "passagenseuropa", "pace", "mudapaisagens", "anamex", "clinafy"];
   const projects = featuredIds.flatMap(id => allProjects.filter(p => p.id === id));
   // O arquivo só aponta para cases que possuem uma página publicada.
-  const archive = allProjects.filter(p => p.overview && !featuredIds.includes(p.id));
+  // A loja da Cacao saiu do ar: o case continua em /projetos, mas não entra na grade da home.
+  const archive = allProjects.filter(p => p.overview && !featuredIds.includes(p.id) && p.id !== "cacaostore");
   const caseBasePath = locale === "en" ? "/en/projetos" : "/projetos";
   return (
     <Section id="projects" progress={progress} range={rangeOf("projects")}>

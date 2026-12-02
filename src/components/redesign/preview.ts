@@ -16,5 +16,6 @@ export function isRedesignPreviewEnabled(): boolean {
  * Reverter é remover a variável e fazer um novo deploy; nenhum arquivo muda.
  */
 export function isNewSiteEnabled(): boolean {
-  return process.env.EDH_NEW_SITE === "1";
+  // Ver next.config.ts: desde 02/12/2026 o site novo só liga com EDH_SITE=novo.
+  return process.env.EDH_SITE === "novo";
 }
