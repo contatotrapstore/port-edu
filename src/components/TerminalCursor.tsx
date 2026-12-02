@@ -61,7 +61,7 @@ export default function TerminalCursor() {
       className="pointer-events-none fixed top-0 left-0 z-[90]"
       style={{ willChange: "transform", opacity: 0 }}
     >
-      <div className="w-[9px] h-[16px] bg-[#4ade80] cursor-blink" />
+      <div className="w-[9px] h-[16px] bg-[#81d8d0] cursor-blink" />
     </div>
   );
 }

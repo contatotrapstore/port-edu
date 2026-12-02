@@ -16,7 +16,7 @@ export default function Error({
 
   return (
     <div className="fixed inset-0 flex flex-col items-center justify-center gap-5 bg-[#0a0a0a] px-6 text-center">
-      <div className="font-[family-name:var(--font-jetbrains-mono)] text-xs text-[#4ade80]">
+      <div className="font-[family-name:var(--font-jetbrains-mono)] text-xs text-[#81d8d0]">
         <span>&gt;</span> erro inesperado
       </div>
       <h1 className="text-xl font-bold text-white font-[family-name:var(--font-jetbrains-mono)]">

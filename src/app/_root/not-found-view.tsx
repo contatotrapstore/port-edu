@@ -30,7 +30,7 @@ export default function NotFoundView({ languages }: { languages: Language[] }) {
         const Heading = index === 0 ? "h1" : "h2";
         return (
           <section key={lang} lang={lang} className="flex flex-col items-center gap-5">
-            <div className="font-[family-name:var(--font-jetbrains-mono)] text-xs text-[#4ade80]">
+            <div className="font-[family-name:var(--font-jetbrains-mono)] text-xs text-[#81d8d0]">
               <span>&gt;</span> 404
             </div>
             <Heading className="text-xl font-bold text-white font-[family-name:var(--font-jetbrains-mono)]">{t.title}</Heading>

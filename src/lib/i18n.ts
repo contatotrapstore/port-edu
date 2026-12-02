@@ -33,6 +33,7 @@ export const ui: Record<Locale, Record<string, string>> = {
     // Navbar
     "nav.available": "vamos conversar sobre seu projeto",
     "nav.hire": "Ver perfil",
+    "nav.quote": "Orçamento",
     "nav.close": "fechar",
     "nav.goTo": "Ir para {label}",
 
@@ -41,6 +42,9 @@ export const ui: Record<Locale, Record<string, string>> = {
     "hero.peakPrefix": "PICO:",
     "hero.projectsPill": "projetos realizados",
     "hero.hireCta": "Ver meu perfil e conversar na Workana",
+    "hero.quoteCta": "Pedir orçamento",
+    "hero.workanaLink": "Prefere contratar pela Workana? Ver o perfil",
+    "hero.recurring": "clientes contrataram de novo",
     "hero.viewProjects": "Ver projetos semelhantes ao seu",
 
     // Projects section
@@ -76,7 +80,7 @@ export const ui: Record<Locale, Record<string, string>> = {
 
     // Contact section
     "contact.title": "Seu próximo projeto",
-    "contact.response": "Envie o contexto do projeto pela Workana. Com essas informações, avalio o caminho técnico e as entregas possíveis.",
+    "contact.response": "Conte o contexto do projeto. Com essas informações, avalio o caminho técnico e respondo com escopo, prazo e valor por escrito.",
 
     // Case study (labels)
     "case.challenge": "desafio",
@@ -147,6 +151,7 @@ export const ui: Record<Locale, Record<string, string>> = {
     // Navbar
     "nav.available": "let’s discuss your project",
     "nav.hire": "View profile",
+    "nav.quote": "Quote",
     "nav.close": "close",
     "nav.goTo": "Go to {label}",
 
@@ -155,6 +160,9 @@ export const ui: Record<Locale, Record<string, string>> = {
     "hero.peakPrefix": "PEAK:",
     "hero.projectsPill": "completed projects",
     "hero.hireCta": "View my profile and discuss on Workana",
+    "hero.quoteCta": "Request a quote",
+    "hero.workanaLink": "Prefer hiring through Workana? View the profile",
+    "hero.recurring": "clients hired again",
     "hero.viewProjects": "Explore projects like yours",
 
     // Projects section
@@ -190,7 +198,7 @@ export const ui: Record<Locale, Record<string, string>> = {
 
     // Contact section
     "contact.title": "Your next project",
-    "contact.response": "Share your project context on Workana. I’ll assess the technical approach and possible deliverables.",
+    "contact.response": "Share your project context. I’ll assess the technical approach and reply with scope, timeline and price in writing.",
 
     // Case study (labels)
     "case.challenge": "challenge",

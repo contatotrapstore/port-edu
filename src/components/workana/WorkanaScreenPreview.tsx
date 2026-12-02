@@ -49,10 +49,10 @@ export default function WorkanaScreenPreview({ src, alt, caption, crop }: Props)
         onClick={() => dialogRef.current?.showModal()}
         aria-haspopup="dialog"
         aria-label={`Ampliar: ${alt}`}
-        className="block w-full cursor-zoom-in overflow-hidden rounded-lg border border-white/15 text-left focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#4ade80]"
+        className="block w-full cursor-zoom-in overflow-hidden rounded-lg border border-white/15 text-left focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#81d8d0]"
       >
         {screen(false)}
-        <span className="flex items-center justify-between gap-3 bg-[#111713] px-4 py-3 text-[15px] text-[#4ade80]">
+        <span className="flex items-center justify-between gap-3 bg-[#111713] px-4 py-3 text-[15px] text-[#81d8d0]">
           Ampliar tela <span aria-hidden="true">⤢</span>
         </span>
       </button>
@@ -74,7 +74,7 @@ export default function WorkanaScreenPreview({ src, alt, caption, crop }: Props)
           <button
             type="button"
             onClick={() => dialogRef.current?.close()}
-            className="min-h-11 shrink-0 rounded-md border border-white/25 px-3 text-sm hover:bg-white/10 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#4ade80]"
+            className="min-h-11 shrink-0 rounded-md border border-white/25 px-3 text-sm hover:bg-white/10 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#81d8d0]"
           >
             Fechar
           </button>

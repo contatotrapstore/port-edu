@@ -43,7 +43,7 @@ export default function ProjectsSection({
           <h2 className="font-display text-2xl md:text-4xl font-bold text-white">
             {t(locale, "projects.title")}<span className="text-white/20">.</span>
           </h2>
-          <Link href={locale === "en" ? "/en/projetos" : "/projetos"} className="text-sm text-white/70 hover:text-[#4ade80] transition-colors py-3 underline underline-offset-4">
+          <Link href={locale === "en" ? "/en/projetos" : "/projetos"} className="text-sm text-white/70 hover:text-[#81d8d0] transition-colors py-3 underline underline-offset-4">
             {t(locale, "projects.allLink", {
               count: allProjects.filter(p => p.overview).length,
             })}
@@ -74,7 +74,7 @@ export default function ProjectsSection({
                 >
                   <span
                     className={`font-[family-name:var(--font-jetbrains-mono)] text-[11px] transition-colors ${
-                      carouselIdx === i ? "text-[#4ade80]" : "text-white/65"
+                      carouselIdx === i ? "text-[#81d8d0]" : "text-white/65"
                     }`}
                   >
                     {String(i + 1).padStart(2, "0")}
@@ -142,7 +142,7 @@ export default function ProjectsSection({
                 {projects[carouselIdx].overview && (
                   <button
                     onClick={() => openCase(projects[carouselIdx])}
-                    className="group/cta inline-flex items-center gap-2 h-9 px-4 rounded-lg border border-[#4ade80]/30 bg-[#4ade80]/[0.06] text-[11px] font-[family-name:var(--font-jetbrains-mono)] uppercase tracking-[2px] text-[#4ade80] hover:bg-[#4ade80]/[0.12] hover:border-[#4ade80]/50 transition-all"
+                    className="group/cta inline-flex items-center gap-2 h-9 px-4 rounded-lg border border-[#81d8d0]/30 bg-[#81d8d0]/[0.06] text-[11px] font-[family-name:var(--font-jetbrains-mono)] uppercase tracking-[2px] text-[#81d8d0] hover:bg-[#81d8d0]/[0.12] hover:border-[#81d8d0]/50 transition-all"
                   >
                     {t(locale, "projects.viewCase")}
                     <span aria-hidden className="transition-transform group-hover/cta:translate-x-0.5">→</span>
@@ -223,7 +223,7 @@ export default function ProjectsSection({
               {projects[carouselIdx].overview && (
                 <button
                   onClick={() => openCase(projects[carouselIdx])}
-                  className="group/cta mt-5 inline-flex items-center gap-2 h-9 px-4 rounded-lg border border-[#4ade80]/30 bg-[#4ade80]/[0.06] text-[11px] font-[family-name:var(--font-jetbrains-mono)] uppercase tracking-[2px] text-[#4ade80] hover:bg-[#4ade80]/[0.12] hover:border-[#4ade80]/50 transition-all"
+                  className="group/cta mt-5 inline-flex items-center gap-2 h-9 px-4 rounded-lg border border-[#81d8d0]/30 bg-[#81d8d0]/[0.06] text-[11px] font-[family-name:var(--font-jetbrains-mono)] uppercase tracking-[2px] text-[#81d8d0] hover:bg-[#81d8d0]/[0.12] hover:border-[#81d8d0]/50 transition-all"
                 >
                   {t(locale, "projects.viewCase")}
                   <span aria-hidden className="transition-transform group-hover/cta:translate-x-0.5">→</span>
@@ -241,7 +241,7 @@ export default function ProjectsSection({
                   onClick={() => setCarouselIdx(i)}
                   aria-label={t(locale, "projects.nth", { n: i + 1 })}
                   aria-pressed={carouselIdx === i}
-                  className="w-8 h-11 shrink-0 flex items-center justify-center rounded focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#4ade80]"
+                  className="w-8 h-11 shrink-0 flex items-center justify-center rounded focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#81d8d0]"
                 >
                   <span
                     aria-hidden="true"

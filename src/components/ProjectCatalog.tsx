@@ -65,7 +65,7 @@ export default function ProjectCatalog({ locale }: { locale: Locale }) {
       <div data-scroll-page lang={locale === "en" ? "en" : "pt-BR"} className="min-h-screen">
         <CaseHeader source={source} />
         <main className="mx-auto max-w-3xl px-5 md:px-8 py-10 md:py-14">
-          <p className="text-xs font-[family-name:var(--font-jetbrains-mono)] text-[#4ade80]">
+          <p className="text-xs font-[family-name:var(--font-jetbrains-mono)] text-[#81d8d0]">
             {locale === "en" ? "PROJECT PORTFOLIO" : "PORTFÓLIO DE PROJETOS"}
           </p>
           <h1 className="mt-4 font-display text-3xl md:text-4xl font-bold text-white leading-tight tracking-tight">
@@ -75,7 +75,7 @@ export default function ProjectCatalog({ locale }: { locale: Locale }) {
           <p className="mt-3 text-sm text-white/55">
             {workanaStats.projectsCompleted} {locale === "en" ? "completed projects on Workana" : "projetos realizados na Workana"} · {workanaStats.level}
           </p>
-          <Link href="/servicos" className="mt-4 inline-flex min-h-11 items-center text-sm text-[#4ade80] underline underline-offset-4 hover:text-white">
+          <Link href="/servicos" className="mt-4 inline-flex min-h-11 items-center text-sm text-[#81d8d0] underline underline-offset-4 hover:text-white">
             {locale === "en" ? "Explore development services (in Portuguese)" : "Conheça os serviços e o que entra em cada escopo"} <span aria-hidden className="ml-2">↗</span>
           </Link>
 

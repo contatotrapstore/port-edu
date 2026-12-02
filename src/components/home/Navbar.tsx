@@ -1,6 +1,5 @@
 "use client";
 
-import Image from "next/image";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useState } from "react";
@@ -9,7 +8,6 @@ import { chapters } from "@/lib/constants";
 import { track } from "@vercel/analytics";
 import { useLocale } from "@/lib/locale";
 import { t, chaptersLabels } from "@/lib/i18n";
-import WorkanaLink from "@/components/workana/WorkanaLink";
 
 /** PT | EN switch — links to the same pathname with/without the /en prefix. */
 function LocaleToggle({ className = "" }: { className?: string }) {
@@ -28,9 +26,9 @@ function LocaleToggle({ className = "" }: { className?: string }) {
       onClick={() => track("locale_toggle", { to: locale === "en" ? "pt" : "en" })}
       className={`inline-flex items-center gap-1 h-8 px-2.5 rounded-md border border-white/10 hover:border-white/25 transition-colors text-[10px] font-[family-name:var(--font-jetbrains-mono)] font-bold tracking-[1px] ${className}`}
     >
-      <span className={locale === "pt" ? "text-[#4ade80]" : "text-white/65"}>PT</span>
+      <span className={locale === "pt" ? "text-[#81d8d0]" : "text-white/65"}>PT</span>
       <span className="text-white/65">|</span>
-      <span className={locale === "en" ? "text-[#4ade80]" : "text-white/65"}>EN</span>
+      <span className={locale === "en" ? "text-[#81d8d0]" : "text-white/65"}>EN</span>
       <span className="sr-only">{locale === "en" ? " — Ver em português" : " — View in English"}</span>
     </Link>
   );
@@ -52,16 +50,16 @@ export default function Navbar({
     <>
       <nav className="fixed top-0 left-0 right-0 z-30 px-6 md:px-10 py-4 md:py-5 flex justify-between items-center backdrop-blur-xl bg-[#0a0a0a]/80 border-b border-white/[0.06]">
         <div className="flex items-center gap-3">
-          <Image
-            src="/EdevsHub.webp"
-            alt="EDevsHub"
-            width={140}
-            height={36}
-            style={{ width: "auto", height: "24px" }}
-            className="invert mix-blend-screen md:[height:28px]"
-          />
-          <span className="hidden md:flex items-center gap-1.5 text-[10px] font-[family-name:var(--font-jetbrains-mono)] text-[#4ade80]/80 ml-4 border-l border-white/[0.06] pl-4">
-            <span className="w-1.5 h-1.5 rounded-full bg-[#4ade80] animate-pulse" />
+          <span className="flex items-center gap-2.5" aria-label="EDevsHub" role="img">
+            <svg viewBox="0 0 48 48" className="h-6 w-auto md:h-7 text-white" aria-hidden="true">
+              <path fill="currentColor" d="M4 4h26l-6 7H11v26h13l6 7H4z" />
+              <path fill="currentColor" d="M37 4h7v40h-7z" />
+              <path fill="#17cfc0" d="M11 20.5h26v7H11z" />
+            </svg>
+            <span className="font-display text-base md:text-lg font-bold tracking-tight text-white">EDevs<span className="text-[#17cfc0]">Hub</span></span>
+          </span>
+          <span className="hidden md:flex items-center gap-1.5 text-[10px] font-[family-name:var(--font-jetbrains-mono)] text-[#81d8d0]/80 ml-4 border-l border-white/[0.06] pl-4">
+            <span className="w-1.5 h-1.5 rounded-full bg-[#81d8d0] animate-pulse" />
             {t(locale, "nav.available")}
           </span>
         </div>
@@ -91,17 +89,17 @@ export default function Navbar({
         {/* Persistent hire CTA + locale toggle */}
         <div className="hidden md:flex items-center gap-2 ml-4">
           <LocaleToggle />
-          <WorkanaLink location="navbar" className={"inline-flex items-center gap-1.5 h-8 px-4 rounded-md bg-[#fbbf24] text-black text-[10px] font-[family-name:var(--font-jetbrains-mono)] font-bold uppercase tracking-[1.5px] hover:bg-[#fcd34d] transition-colors shrink-0"}>
-            ★ {t(locale, "nav.hire")}
-          </WorkanaLink>
+          <Link href="/contratar" className={"inline-flex items-center gap-1.5 h-8 px-4 rounded-md bg-[#17cfc0] text-black text-[10px] font-[family-name:var(--font-jetbrains-mono)] font-bold uppercase tracking-[1.5px] hover:bg-[#81d8d0] transition-colors shrink-0"}>
+            {t(locale, "nav.quote")} →
+          </Link>
         </div>
 
         {/* Mobile: locale toggle + compact CTA + hamburger */}
         <div className="md:hidden flex items-center gap-2">
           <LocaleToggle />
-          <WorkanaLink location="navbar_mobile" className={"inline-flex items-center h-8 px-3 rounded-md bg-[#fbbf24] text-black text-[10px] font-[family-name:var(--font-jetbrains-mono)] font-bold uppercase tracking-[1px]"}>
-            {t(locale, "nav.hire")}
-          </WorkanaLink>
+          <Link href="/contratar" className={"inline-flex items-center h-8 px-3 rounded-md bg-[#17cfc0] text-black text-[10px] font-[family-name:var(--font-jetbrains-mono)] font-bold uppercase tracking-[1px]"}>
+            {t(locale, "nav.quote")}
+          </Link>
         <button
           className="flex flex-col gap-1.5 p-2"
           onClick={() => setMenuOpen(!menuOpen)}
@@ -132,7 +130,7 @@ export default function Navbar({
                 currentChapter === i ? "text-white" : "text-white/55"
               }`}
             >
-              <span className="text-[#4ade80] mr-2">0{i + 1}</span>
+              <span className="text-[#81d8d0] mr-2">0{i + 1}</span>
               {labels[i] ?? ch.label}
             </button>
           ))}

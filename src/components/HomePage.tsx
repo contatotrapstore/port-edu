@@ -182,7 +182,7 @@ export default function HomePage({ locale }: { locale: Locale }) {
       {/* Reading progress — hairline at the very top (mobile + desktop orientation cue) */}
       <div className="fixed top-0 left-0 right-0 h-[2px] z-40 pointer-events-none" aria-hidden>
         <div
-          className="h-full bg-gradient-to-r from-[#4ade80]/70 to-[#4ade80]"
+          className="h-full bg-gradient-to-r from-[#81d8d0]/70 to-[#81d8d0]"
           style={{ width: `${Math.min(100, Math.max(2, progress * 100))}%` }}
         />
       </div>
@@ -207,7 +207,7 @@ export default function HomePage({ locale }: { locale: Locale }) {
         className="scroll-indicator pointer-events-none fixed bottom-8 left-1/2 -translate-x-1/2 z-20 flex flex-col items-center gap-2"
         animate={{ opacity: progress < 0.08 ? 1 : 0 }}
       >
-        <div className="font-[family-name:var(--font-jetbrains-mono)] text-xs text-[#4ade80]">
+        <div className="font-[family-name:var(--font-jetbrains-mono)] text-xs text-[#81d8d0]">
           <span className="cursor-blink">&gt;</span> scroll_down <span className="text-white/35">· {t(locale, "scroll.hint")}</span>
         </div>
         <ChevronDown className="w-4 h-4 text-white/20 animate-bounce" />

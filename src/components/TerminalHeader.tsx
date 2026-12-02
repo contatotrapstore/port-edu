@@ -14,7 +14,7 @@ export default function TerminalHeader({
   return (
     <div
       className={`flex items-center h-8 px-3 border-b ${
-        gold ? "bg-[#fbbf24]/[0.05] border-[#fbbf24]/10" : "bg-white/[0.03] border-white/[0.06]"
+        gold ? "bg-[#17cfc0]/[0.05] border-[#17cfc0]/10" : "bg-white/[0.03] border-white/[0.06]"
       }`}
     >
       <div className="terminal-dots">
@@ -22,7 +22,7 @@ export default function TerminalHeader({
       </div>
       <span
         className={`ml-3 text-[11px] font-[family-name:var(--font-jetbrains-mono)] ${
-          gold ? "text-[#fbbf24]/80" : "text-white/65"
+          gold ? "text-[#17cfc0]/80" : "text-white/65"
         }`}
       >
         {title}

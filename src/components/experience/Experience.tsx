@@ -176,7 +176,7 @@ function MatrixRain({ count = 80 }) {
   return (
     <instancedMesh ref={mesh} args={[undefined, undefined, count]}>
       <boxGeometry args={[1, 3, 0.1]} />
-      <meshBasicMaterial color="#4ade80" transparent opacity={0.06} />
+      <meshBasicMaterial color="#81d8d0" transparent opacity={0.06} />
     </instancedMesh>
   );
 }

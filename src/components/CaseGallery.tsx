@@ -84,7 +84,7 @@ export default function CaseGallery({ images, title, caption }: { images: string
               aria-current={i === idx}
               className={`relative h-14 w-24 shrink-0 overflow-hidden rounded border transition-all ${
                 i === idx
-                  ? "border-[#4ade80]/60 opacity-100"
+                  ? "border-[#81d8d0]/60 opacity-100"
                   : "border-white/[0.08] opacity-50 hover:opacity-80"
               }`}
             >

@@ -139,7 +139,7 @@ export default function ProjectCaseStudy({
 
           <Link
             href={`/${locale === "en" ? "en/" : ""}projetos/${project.id}`}
-            className="inline-flex items-center gap-1.5 mb-5 text-[11px] font-[family-name:var(--font-jetbrains-mono)] text-[#4ade80] hover:text-[#86efac] border-b border-[#4ade80]/30 hover:border-[#4ade80]/60 pb-0.5 transition-colors"
+            className="inline-flex items-center gap-1.5 mb-5 text-[11px] font-[family-name:var(--font-jetbrains-mono)] text-[#81d8d0] hover:text-[#86efac] border-b border-[#81d8d0]/30 hover:border-[#81d8d0]/60 pb-0.5 transition-colors"
           >
 {t(locale, "case.viewFull")} <span aria-hidden>→</span>
           </Link>

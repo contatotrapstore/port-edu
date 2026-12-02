@@ -92,7 +92,7 @@ const processSteps = [
   },
 ];
 
-const profileCtaClassName = "wk-cta inline-flex min-h-12 items-center justify-center gap-3 rounded-lg bg-[#fbbf24] px-5 py-3 text-center text-[15px] font-semibold leading-snug text-black transition-colors hover:bg-[#fcd34d] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#fbbf24]";
+const profileCtaClassName = "wk-cta inline-flex min-h-12 items-center justify-center gap-3 rounded-lg bg-[#17cfc0] px-5 py-3 text-center text-[15px] font-semibold leading-snug text-black transition-colors hover:bg-[#81d8d0] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#17cfc0]";
 
 export default function WorkanaLandingPage() {
   const reviews = featuredReviewAuthors.flatMap((author) => {
@@ -117,11 +117,11 @@ export default function WorkanaLandingPage() {
               width={48}
               height={48}
               priority
-              className="h-12 w-12 rounded-full border border-[#fbbf24]/40 object-cover"
+              className="h-12 w-12 rounded-full border border-[#17cfc0]/40 object-cover"
             />
             <div>
               <p className="font-display text-base font-semibold text-white">Eduardo Gouveia</p>
-              <p className="text-sm text-white/65">Full Stack Sênior · <span className="text-[#fbbf24]">Workana HERO</span></p>
+              <p className="text-sm text-white/65">Full Stack Sênior · <span className="text-[#17cfc0]">Workana HERO</span></p>
             </div>
           </header>
 
@@ -134,14 +134,14 @@ export default function WorkanaLandingPage() {
             </p>
             <p className="mt-5 text-[15px] leading-relaxed text-white/75">
               <strong className="font-semibold text-white">{workanaStats.projectsCompleted} projetos realizados</strong>
-              {" · "}<span className="text-[#fbbf24]">★ {rating}/5</span>
+              {" · "}<span className="text-[#17cfc0]">★ {rating}/5</span>
               {" em "}{workanaStats.clientReviews} avaliações na Workana
             </p>
             <div className="mt-6 flex flex-col items-start gap-4 sm:flex-row sm:items-center sm:gap-6">
               <WorkanaLink location="workana_lp_top" className={profileCtaClassName}>
                 Ver meu perfil na Workana <span aria-hidden="true">↗</span>
               </WorkanaLink>
-              <a href="#projetos" className="wk-cta py-2 text-[15px] text-[#4ade80] underline decoration-[#4ade80]/40 underline-offset-4 hover:decoration-[#4ade80] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#4ade80]">
+              <a href="#projetos" className="wk-cta py-2 text-[15px] text-[#81d8d0] underline decoration-[#81d8d0]/40 underline-offset-4 hover:decoration-[#81d8d0] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#81d8d0]">
                 Conhecer os projetos
               </a>
             </div>
@@ -158,13 +158,13 @@ export default function WorkanaLandingPage() {
                   <TerminalHeader title={project.name} />
                   <div className={`p-5 md:p-7 ${project.screen ? "grid gap-6 md:grid-cols-[1fr_1.08fr] md:items-center" : "max-w-3xl"}`}>
                     <div>
-                      <p className="text-sm font-medium text-[#4ade80]">{project.category}</p>
+                      <p className="text-sm font-medium text-[#81d8d0]">{project.category}</p>
                       <h3 className="mt-2 font-display text-xl font-semibold leading-snug text-white md:text-2xl">{project.title}</h3>
                       <p className="mt-3 text-base leading-relaxed text-white/75">{project.description}</p>
                       <ul className="mt-4 space-y-2 text-[15px] leading-relaxed text-white/70">
                         {project.details.map((detail) => (
                           <li key={detail} className="flex gap-2">
-                            <span className="text-[#4ade80]" aria-hidden="true">✓</span>{detail}
+                            <span className="text-[#81d8d0]" aria-hidden="true">✓</span>{detail}
                           </li>
                         ))}
                       </ul>
@@ -182,7 +182,7 @@ export default function WorkanaLandingPage() {
             <ol className="mt-6 grid gap-x-8 gap-y-6 sm:grid-cols-2">
               {processSteps.map((step, index) => (
                 <li key={step.title} className="flex gap-4 border-t border-white/15 pt-5">
-                  <span className="pt-0.5 font-mono text-sm text-[#4ade80]" aria-hidden="true">0{index + 1}</span>
+                  <span className="pt-0.5 font-mono text-sm text-[#81d8d0]" aria-hidden="true">0{index + 1}</span>
                   <div>
                     <h3 className="text-lg font-semibold text-white">{step.title}</h3>
                     <p className="mt-2 text-base leading-relaxed text-white/70">{step.description}</p>
@@ -190,7 +190,7 @@ export default function WorkanaLandingPage() {
                 </li>
               ))}
             </ol>
-            <p className="mt-6 border-l-2 border-[#4ade80]/60 pl-4 text-[15px] leading-relaxed text-white/75">
+            <p className="mt-6 border-l-2 border-[#81d8d0]/60 pl-4 text-[15px] leading-relaxed text-white/75">
               Se a necessidade mudar, revisamos prazo e valor juntos. O combinado fica registrado na Workana.
             </p>
           </section>
@@ -201,7 +201,7 @@ export default function WorkanaLandingPage() {
             <div className="mt-6 space-y-4">
               {reviews.map((review) => (
                 <figure key={review.author} className="terminal-window p-5 md:p-6">
-                  <p className="text-sm tracking-wider text-[#fbbf24]" aria-label={`Nota ${review.rating} de 5`}>{"★".repeat(review.rating)}</p>
+                  <p className="text-sm tracking-wider text-[#17cfc0]" aria-label={`Nota ${review.rating} de 5`}>{"★".repeat(review.rating)}</p>
                   <blockquote className="mt-3 text-base leading-relaxed text-white/80">“{review.text}”</blockquote>
                   <figcaption className="mt-4 border-t border-white/10 pt-4 text-[15px] leading-relaxed">
                     <p className="font-semibold text-white">{review.author} <span className="font-normal text-white/60">· {review.date}</span></p>
@@ -210,7 +210,7 @@ export default function WorkanaLandingPage() {
                 </figure>
               ))}
             </div>
-            <WorkanaLink location="workana_lp_reviews" className="wk-cta mt-5 inline-block py-2 text-[15px] text-[#4ade80] underline decoration-[#4ade80]/40 underline-offset-4 hover:decoration-[#4ade80] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#4ade80]">
+            <WorkanaLink location="workana_lp_reviews" className="wk-cta mt-5 inline-block py-2 text-[15px] text-[#81d8d0] underline decoration-[#81d8d0]/40 underline-offset-4 hover:decoration-[#81d8d0] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#81d8d0]">
               Conferir as avaliações no meu perfil ↗
             </WorkanaLink>
           </section>

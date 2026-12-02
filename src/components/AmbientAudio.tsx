@@ -37,7 +37,7 @@ export default function AmbientAudio() {
         aria-label={on ? t(locale, "audio.ariaOn") : t(locale, "audio.ariaOff")}
         className={`fixed bottom-6 left-6 z-30 flex items-center gap-2 rounded-full border px-3 py-2 backdrop-blur-xl transition-all duration-300 font-[family-name:var(--font-jetbrains-mono)] text-[10px] uppercase tracking-[2px] ${
           on
-            ? "border-[#4ade80]/40 bg-[#4ade80]/10 text-[#4ade80]"
+            ? "border-[#81d8d0]/40 bg-[#81d8d0]/10 text-[#81d8d0]"
             : "border-white/[0.08] bg-[#0a0a0a]/70 text-white/40 hover:text-white/70 hover:border-white/20"
         }`}
       >
@@ -45,9 +45,9 @@ export default function AmbientAudio() {
         <span className="hidden sm:inline">{on ? t(locale, "audio.on") : t(locale, "audio.off")}</span>
         {on && (
           <span className="flex items-end gap-[2px] h-3" aria-hidden>
-            <span className="w-[2px] bg-[#4ade80] animate-pulse" style={{ height: "60%" }} />
-            <span className="w-[2px] bg-[#4ade80] animate-pulse" style={{ height: "100%", animationDelay: "0.15s" }} />
-            <span className="w-[2px] bg-[#4ade80] animate-pulse" style={{ height: "40%", animationDelay: "0.3s" }} />
+            <span className="w-[2px] bg-[#81d8d0] animate-pulse" style={{ height: "60%" }} />
+            <span className="w-[2px] bg-[#81d8d0] animate-pulse" style={{ height: "100%", animationDelay: "0.15s" }} />
+            <span className="w-[2px] bg-[#81d8d0] animate-pulse" style={{ height: "40%", animationDelay: "0.3s" }} />
           </span>
         )}
       </button>

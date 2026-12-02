@@ -1,5 +1,5 @@
 import Link from "next/link";
-import Image from "next/image";
+import BrandMark from "@/components/BrandMark";
 
 /**
  * Nav mínima da landing: logo, uma âncora e nada mais.
@@ -15,14 +15,7 @@ export default function LandingNav({ stayOnPage = false }: { stayOnPage?: boolea
           href={stayOnPage ? "#topo" : "/"}
           aria-label={stayOnPage ? "EDevsHub, voltar ao início da página" : "EDevsHub, ir para o portfólio"}
         >
-          <Image
-            src="/EdevsHub.webp"
-            alt="EDevsHub"
-            width={104}
-            height={28}
-            priority
-            className="lp-logo"
-          />
+          <BrandMark size={26} />
         </Link>
         <a href="#solucoes" className="lp-nav-link">
           O que eu construo

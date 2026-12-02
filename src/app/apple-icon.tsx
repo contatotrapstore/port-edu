@@ -15,7 +15,7 @@ export default function AppleIcon() {
           alignItems: "center",
           justifyContent: "center",
           background: "#0a0a0a",
-          border: "5px solid rgba(74, 222, 128, 0.35)",
+          border: "5px solid rgba(129, 216, 208, 0.35)",
           borderRadius: 40,
         }}
       >
@@ -23,7 +23,7 @@ export default function AppleIcon() {
           <defs>
             <linearGradient id="edh-apple" x1="0" y1="0" x2="0" y2="32" gradientUnits="userSpaceOnUse">
               <stop offset="0" stopColor="#5ef08f" />
-              <stop offset="1" stopColor="#22c55e" />
+              <stop offset="1" stopColor="#17cfc0" />
             </linearGradient>
           </defs>
           <path

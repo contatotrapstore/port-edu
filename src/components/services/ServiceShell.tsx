@@ -8,14 +8,14 @@ export default function ServiceShell({ children }: { children: ReactNode }) {
       <a href="#conteudo" className="skip-link">Pular para o conteúdo</a>
       <header className="border-b border-white/10 bg-[#0a0c0b]">
         <div className="mx-auto flex max-w-6xl flex-wrap items-center justify-between gap-x-8 gap-y-3 px-5 py-5 sm:px-8">
-          <Link href="/" className="inline-flex min-h-11 items-center gap-2 font-display text-lg font-semibold focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#4ade80]" aria-label="EDevsHub, início">
-            <span aria-hidden="true" className="font-mono text-[#4ade80]">&gt;_</span> EDevsHub
+          <Link href="/" className="inline-flex min-h-11 items-center gap-2 font-display text-lg font-semibold focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#81d8d0]" aria-label="EDevsHub, início">
+            <span aria-hidden="true" className="font-mono text-[#81d8d0]">&gt;_</span> EDevsHub
           </Link>
           <nav aria-label="Navegação principal" className="flex flex-wrap items-center gap-x-5 text-sm text-white/75 sm:gap-x-7">
-            <Link href="/" className="py-3 hover:text-white focus-visible:outline-2 focus-visible:outline-[#4ade80]">Início</Link>
-            <Link href="/projetos" className="py-3 hover:text-white focus-visible:outline-2 focus-visible:outline-[#4ade80]">Projetos</Link>
-            <Link href="/servicos" className="py-3 text-[#4ade80] underline decoration-[#4ade80]/35 underline-offset-4 focus-visible:outline-2 focus-visible:outline-[#4ade80]">Serviços</Link>
-            <WorkanaLink location="services_navigation" className="hidden min-h-11 items-center rounded-lg border border-[#fbbf24]/35 px-4 py-2 text-[#fbbf24] transition-colors hover:bg-[#fbbf24]/10 focus-visible:outline-2 focus-visible:outline-[#fbbf24] sm:inline-flex">
+            <Link href="/" className="py-3 hover:text-white focus-visible:outline-2 focus-visible:outline-[#81d8d0]">Início</Link>
+            <Link href="/projetos" className="py-3 hover:text-white focus-visible:outline-2 focus-visible:outline-[#81d8d0]">Projetos</Link>
+            <Link href="/servicos" className="py-3 text-[#81d8d0] underline decoration-[#81d8d0]/35 underline-offset-4 focus-visible:outline-2 focus-visible:outline-[#81d8d0]">Serviços</Link>
+            <WorkanaLink location="services_navigation" className="hidden min-h-11 items-center rounded-lg border border-[#17cfc0]/35 px-4 py-2 text-[#17cfc0] transition-colors hover:bg-[#17cfc0]/10 focus-visible:outline-2 focus-visible:outline-[#17cfc0] sm:inline-flex">
               Perfil na Workana ↗
             </WorkanaLink>
           </nav>
@@ -28,7 +28,7 @@ export default function ServiceShell({ children }: { children: ReactNode }) {
           <div className="flex flex-wrap items-center gap-x-6 gap-y-3">
             <Link href="/projetos" className="py-2 underline underline-offset-4 hover:text-white">Conhecer os projetos</Link>
             <Link href="/politica-de-privacidade" className="py-2 underline underline-offset-4 hover:text-white">Privacidade</Link>
-            <WorkanaLink location="services_footer" className="py-2 text-[#fbbf24] underline underline-offset-4">Ver perfil na Workana ↗</WorkanaLink>
+            <WorkanaLink location="services_footer" className="py-2 text-[#17cfc0] underline underline-offset-4">Ver perfil na Workana ↗</WorkanaLink>
           </div>
         </div>
       </footer>

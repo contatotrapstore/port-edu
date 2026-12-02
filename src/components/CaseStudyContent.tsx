@@ -41,8 +41,8 @@ export default function CaseStudyContent({ project }: { project: Project }) {
       </p>
 
       {role && (
-        <div className="border-l-2 border-[#4ade80]/50 pl-4">
-          <Label color="#4ade80">{t(locale, "case.role")}</Label>
+        <div className="border-l-2 border-[#81d8d0]/50 pl-4">
+          <Label color="#81d8d0">{t(locale, "case.role")}</Label>
           <p className="text-[15px] leading-relaxed text-white/80">{role}</p>
         </div>
       )}
@@ -81,11 +81,11 @@ export default function CaseStudyContent({ project }: { project: Project }) {
 
       {capabilities && capabilities.length > 0 && (
         <div>
-          <Label color="#4ade80">{t(locale, "case.productOutput")}</Label>
+          <Label color="#81d8d0">{t(locale, "case.productOutput")}</Label>
           <ul className="space-y-1.5">
             {capabilities.map((o) => (
               <li key={o} className="text-[15px] leading-relaxed text-white/75 flex items-start gap-2">
-                <span className="text-[#4ade80] shrink-0">▹</span>
+                <span className="text-[#81d8d0] shrink-0">▹</span>
                 <span>{o}</span>
               </li>
             ))}
@@ -110,7 +110,7 @@ export default function CaseStudyContent({ project }: { project: Project }) {
       {insights && <CaseInsights content={insights} locale={locale} />}
 
       <div className="flex flex-col sm:flex-row sm:flex-wrap gap-3 pt-1">
-        <WorkanaLink location={`case_${project.id}`} className="inline-flex items-center justify-center gap-2 text-[14px] font-bold text-black px-5 min-h-12 py-3 rounded-lg bg-[#fbbf24] hover:bg-[#fcd34d] transition-colors text-center">
+        <WorkanaLink location={`case_${project.id}`} className="inline-flex items-center justify-center gap-2 text-[14px] font-bold text-black px-5 min-h-12 py-3 rounded-lg bg-[#17cfc0] hover:bg-[#81d8d0] transition-colors text-center">
           {t(locale, "case.discuss")} <span aria-hidden>↗</span>
         </WorkanaLink>
         {project.url && (

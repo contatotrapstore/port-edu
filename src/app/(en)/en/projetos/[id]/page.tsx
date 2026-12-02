@@ -78,7 +78,7 @@ function CardNav({ p, dir }: { p: (typeof projects)[number]; dir: "prev" | "next
         <span className="block text-[9px] font-[family-name:var(--font-jetbrains-mono)] uppercase tracking-[2px] text-white/45 mb-0.5">
           {dir === "prev" ? "← previous case" : "next case →"}
         </span>
-        <span className="block font-display font-bold text-white text-sm truncate group-hover:text-[#4ade80] transition-colors">{p.title}</span>
+        <span className="block font-display font-bold text-white text-sm truncate group-hover:text-[#81d8d0] transition-colors">{p.title}</span>
       </span>
     </Link>
   );
@@ -150,7 +150,7 @@ export default async function ProjectPage({
               projects
             </Link>
             <span aria-hidden className="text-white/25">/</span>
-            <span className="text-[#4ade80]">{project.id}</span>
+            <span className="text-[#81d8d0]">{project.id}</span>
           </nav>
 
           <div className="mt-7 flex items-start justify-between gap-3">

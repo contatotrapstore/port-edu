@@ -154,7 +154,7 @@ export default function PoliticaPage() {
         <div className="mt-12 pb-4">
           <Link
             href="/contratar"
-            className="text-[12px] font-[family-name:var(--font-jetbrains-mono)] text-white/50 hover:text-[#4ade80] transition-colors"
+            className="text-[12px] font-[family-name:var(--font-jetbrains-mono)] text-white/50 hover:text-[#81d8d0] transition-colors"
           >
             ← voltar para contratação
           </Link>

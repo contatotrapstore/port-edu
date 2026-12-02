@@ -23,7 +23,7 @@ export default function ServiceCaseCard({ project, featured = false }: { project
       <div className={`flex flex-1 flex-col justify-center ${featured ? "border-t border-white/10 p-5 md:border-l md:border-t-0 md:p-8" : "border-t border-white/10 p-5"}`}>
         <h3 className="font-display text-xl font-semibold text-white md:text-2xl">{project.name}</h3>
         <p className="mt-3 text-base leading-relaxed text-white/75">{project.description}</p>
-        <Link href={`/projetos/${project.id}`} className="mt-5 inline-flex min-h-11 items-center self-start text-[15px] font-medium text-[#4ade80] underline decoration-[#4ade80]/35 underline-offset-4 hover:decoration-[#4ade80] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#4ade80]">
+        <Link href={`/projetos/${project.id}`} className="mt-5 inline-flex min-h-11 items-center self-start text-[15px] font-medium text-[#81d8d0] underline decoration-[#81d8d0]/35 underline-offset-4 hover:decoration-[#81d8d0] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#81d8d0]">
           Conhecer o case de {project.name} <span aria-hidden="true" className="ml-2">→</span>
         </Link>
       </div>

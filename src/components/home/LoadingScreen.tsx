@@ -1,10 +1,10 @@
 "use client";
 
-import Image from "next/image";
 import { useState, useEffect } from "react";
 import { m } from "framer-motion";
 import { useLocale } from "@/lib/locale";
 import { t, loadingMessagesByLocale } from "@/lib/i18n";
+import BrandMark from "@/components/BrandMark";
 
 // --- Loading Screen ---
 export default function LoadingScreen({
@@ -71,21 +71,21 @@ export default function LoadingScreen({
         animate={{ opacity: 1, filter: "blur(0px)" }}
         transition={{ duration: 1 }}
       >
-        <Image src="/EdevsHub.webp" alt="EDevsHub" width={180} height={48} priority className="invert mix-blend-screen" />
+        <BrandMark size={44} />
       </m.div>
 
       {/* Terminal boot messages */}
       <div className="mt-8 font-[family-name:var(--font-jetbrains-mono)] text-xs space-y-1 w-72">
         {loadingMessages.slice(0, msgIndex + 1).map((msg, i) => (
           <div key={i} className="flex items-center gap-2">
-            <span className="text-[#4ade80]">&gt;</span>
+            <span className="text-[#81d8d0]">&gt;</span>
             <span className="text-white/50">{msg}</span>
-            {i < msgIndex && <span className="text-[#4ade80] ml-auto">[OK]</span>}
+            {i < msgIndex && <span className="text-[#81d8d0] ml-auto">[OK]</span>}
             {i === msgIndex && !isLoaded && (
-              <span className="cursor-blink text-[#4ade80] ml-auto">...</span>
+              <span className="cursor-blink text-[#81d8d0] ml-auto">...</span>
             )}
             {i === msgIndex && isLoaded && (
-              <span className="text-[#4ade80] ml-auto">[OK]</span>
+              <span className="text-[#81d8d0] ml-auto">[OK]</span>
             )}
           </div>
         ))}

@@ -109,7 +109,7 @@ export default function TerminalPrompt() {
       {lines.map((l, i) => (
         <p
           key={i}
-          className={l.startsWith("$") ? "text-[#4ade80]" : "text-white/55 whitespace-pre-wrap"}
+          className={l.startsWith("$") ? "text-[#81d8d0]" : "text-white/55 whitespace-pre-wrap"}
         >
           {l}
         </p>
@@ -122,7 +122,7 @@ export default function TerminalPrompt() {
           setValue("");
         }}
       >
-        <span className="text-[#4ade80] shrink-0">$</span>
+        <span className="text-[#81d8d0] shrink-0">$</span>
         <input
           ref={inputRef}
           value={value}
@@ -131,7 +131,7 @@ export default function TerminalPrompt() {
           placeholder={t(locale, "terminal.placeholder")}
           autoComplete="off"
           spellCheck={false}
-          className="w-full bg-transparent outline-none text-white/85 placeholder:text-white/25 caret-[#4ade80]"
+          className="w-full bg-transparent outline-none text-white/85 placeholder:text-white/25 caret-[#81d8d0]"
         />
       </form>
     </div>

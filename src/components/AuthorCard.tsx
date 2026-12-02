@@ -17,7 +17,7 @@ export default function AuthorCard({ source, locale = "pt" }: { source: string; 
         alt=""
         width={64}
         height={64}
-        className="w-16 h-16 rounded-full object-cover border-2 border-[#fbbf24]/50 shrink-0"
+        className="w-16 h-16 rounded-full object-cover border-2 border-[#17cfc0]/50 shrink-0"
       />
       <div className="flex-1 min-w-0 text-center sm:text-left">
         <p className="font-display font-bold text-white">Eduardo Gouveia</p>
@@ -26,7 +26,7 @@ export default function AuthorCard({ source, locale = "pt" }: { source: string; 
             projects: workanaStats.projectsCompleted,
             reviews: workanaStats.clientReviews,
           })}
-          <span className="block text-[#fbbf24]">★ {workanaStats.rating.toLocaleString(locale === "pt" ? "pt-BR" : "en-US")}/5 · {workanaStats.level}</span>
+          <span className="block text-[#17cfc0]">★ {workanaStats.rating.toLocaleString(locale === "pt" ? "pt-BR" : "en-US")}/5 · {workanaStats.level}</span>
         </p>
         <p className="mt-1 text-xs text-white/45">
           {t(locale, "case.verifiedAt", { date: workanaStats.verifiedAtLabel })}
@@ -34,7 +34,7 @@ export default function AuthorCard({ source, locale = "pt" }: { source: string; 
       </div>
       <WorkanaLink
         location={`${source}_author`}
-        className="shrink-0 inline-flex items-center gap-2 min-h-11 px-4 py-3 rounded-lg bg-[#fbbf24] text-black text-sm font-bold hover:bg-[#fcd34d] transition-colors"
+        className="shrink-0 inline-flex items-center gap-2 min-h-11 px-4 py-3 rounded-lg bg-[#17cfc0] text-black text-sm font-bold hover:bg-[#81d8d0] transition-colors"
       >
         {t(locale, "case.profile")}
         <span aria-hidden>↗</span>

@@ -29,7 +29,7 @@ export default function TypewriterText({ text, delay = 0 }: { text: string; dela
   return (
     <span>
       {displayed}
-      <span className="cursor-blink text-[#4ade80]">_</span>
+      <span className="cursor-blink text-[#81d8d0]">_</span>
     </span>
   );
 }

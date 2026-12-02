@@ -206,7 +206,7 @@ export default function SkillConstellation({
             </div>
             {related.length > 0 ? (
               <>
-                <div className="text-[9px] font-[family-name:var(--font-jetbrains-mono)] uppercase tracking-[2px] text-[#4ade80] mb-1">
+                <div className="text-[9px] font-[family-name:var(--font-jetbrains-mono)] uppercase tracking-[2px] text-[#81d8d0] mb-1">
                   &gt; {t(locale, "skills.usedIn")}
                 </div>
                 <div className="flex flex-wrap gap-1">
@@ -216,7 +216,7 @@ export default function SkillConstellation({
                       onClick={() => p.overview && onOpenCase(p)}
                       className={`text-[10px] font-[family-name:var(--font-jetbrains-mono)] px-1.5 py-0.5 rounded border border-white/10 ${
                         p.overview
-                          ? "text-white/75 hover:text-[#4ade80] hover:border-[#4ade80]/40"
+                          ? "text-white/75 hover:text-[#81d8d0] hover:border-[#81d8d0]/40"
                           : "text-white/40 cursor-default"
                       }`}
                     >

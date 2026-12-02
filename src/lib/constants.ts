@@ -74,8 +74,7 @@ export const siteConfig: SiteConfig = {
 /**
  * Números do perfil público na Workana: a única fonte de prova do site.
  *
- * Conferidos no perfil público em 29/10/2026 (capturas e extração em
- * output/redesign-previa-2026-10-29-site/evidencia/). Cada campo repete um
+ * Conferidos no perfil público em 02/12/2026 (leitura da página pública). Cada campo repete um
  * rótulo do perfil:
  *   projectsCompleted  "Projetos realizados"
  *   projectsRunning    "Projetos em execução"
@@ -91,18 +90,18 @@ export const siteConfig: SiteConfig = {
  * Antes havia dois snapshots (01/09 e 21/09) e a /contratar mostrava o antigo.
  */
 export const workanaProfile = {
-  verifiedAt: "2026-10-29",
-  verifiedAtLabel: "29/10/2026",
-  projectsCompleted: 187,
-  projectsRunning: 8,
-  clientReviews: 187,
+  verifiedAt: "2026-12-02",
+  verifiedAtLabel: "02/12/2026",
+  projectsCompleted: 190,
+  projectsRunning: 6,
+  clientReviews: 192,
   recurringClients: 43,
-  rating: 4.76,
+  rating: 4.77,
   ratingMax: 5,
   certifications: 7,
   hourlyRate: 200,
-  overallRank: 30,
-  totalProfessionals: "15.29M",
+  overallRank: 129,
+  totalProfessionals: "15.5M",
   level: "HERO",
   memberSince: "Fev/2023",
   workanaProfileUrl: "https://www.workana.com/freelancer/89c9896a5874018ef858f71acf0f5dc6",
@@ -1102,13 +1101,13 @@ export const chapterTargets = [0.05, 0.3, 0.55, 0.77, 0.92];
 
 // Floating code snippets for hero decoration
 export const codeSnippets = [
-  { lang: "javascript", code: "const app = express();\napp.listen(3000);", color: "#fbbf24" },
+  { lang: "javascript", code: "const app = express();\napp.listen(3000);", color: "#17cfc0" },
   { lang: "python", code: "def neural_net(x):\n  return model.predict(x)", color: "#60a5fa" },
   { lang: "go", code: "func main() {\n  http.ListenAndServe(\n    \":8080\", nil)\n}", color: "#34d399" },
   { lang: "sql", code: "SELECT * FROM users\nWHERE active = true;", color: "#c084fc" },
   { lang: "typescript", code: "interface Dev {\n  name: string;\n  stack: string[];\n}", color: "#60a5fa" },
   { lang: "css", code: ".matrix {\n  display: grid;\n  animation: glow 2s;\n}", color: "#fb923c" },
-  { lang: "bash", code: "$ docker compose up -d\n$ kubectl apply -f deploy", color: "#4ade80" },
+  { lang: "bash", code: "$ docker compose up -d\n$ kubectl apply -f deploy", color: "#81d8d0" },
   { lang: "rust", code: "fn main() {\n  println!(\"Hello!\");\n}", color: "#fb923c" },
 ];
 
@@ -1116,15 +1115,15 @@ export const codeSnippets = [
 export const catColors: Record<string, string> = {
   frontend: "#c0c0c0",
   backend: "#60a5fa",
-  devops: "#4ade80",
+  devops: "#81d8d0",
   tools: "#c084fc",
 };
 
 // Project category colors (single source — consumed by the projects carousel)
 export const projectColors: Record<string, string> = {
   saas: "#60a5fa",
-  ecommerce: "#fbbf24",
+  ecommerce: "#17cfc0",
   mobile: "#c084fc",
-  sistema: "#4ade80",
+  sistema: "#81d8d0",
   web: "#fb923c",
 };

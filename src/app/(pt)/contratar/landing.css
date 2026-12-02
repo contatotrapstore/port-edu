@@ -24,9 +24,9 @@
   --line-2: #2a322f;
 
   /* Acento único, dessaturado do neon original para não gritar */
-  --acc: #3fcf7f;
-  --acc-ink: #6ee7a8;
-  --acc-dim: rgba(63, 207, 127, 0.12);
+  --acc: #17cfc0;
+  --acc-ink: #81d8d0;
+  --acc-dim: rgba(23, 207, 192, 0.12);
 
   --r: 10px; /* raio único em toda a página */
 
@@ -119,7 +119,7 @@
   content: "";
   position: absolute;
   inset: -30% 40% 40% -10%;
-  background: radial-gradient(closest-side, rgba(63, 207, 127, 0.1), transparent);
+  background: radial-gradient(closest-side, rgba(23, 207, 192, 0.1), transparent);
   pointer-events: none;
 }
 
@@ -542,7 +542,7 @@
   padding-block: clamp(4rem, 9vw, 7rem);
   border-top: 1px solid var(--line);
   background:
-    radial-gradient(120% 100% at 50% 0%, rgba(63, 207, 127, 0.09), transparent 60%),
+    radial-gradient(120% 100% at 50% 0%, rgba(23, 207, 192, 0.09), transparent 60%),
     var(--bg);
   text-align: center;
 }

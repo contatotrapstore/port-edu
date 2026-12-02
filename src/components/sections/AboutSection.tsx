@@ -24,11 +24,11 @@ export default function AboutSection({ progress, onChapterClick }: {
         <div className="mt-7 grid md:grid-cols-[1fr_auto] gap-8 items-start">
           <div>
             <p className="text-base leading-relaxed text-white/75">{siteConfig.bio}</p>
-            <p className="mt-5 text-sm text-[#4ade80]">{t(locale, "about.methodBody")}</p>
+            <p className="mt-5 text-sm text-[#81d8d0]">{t(locale, "about.methodBody")}</p>
           </div>
           <div className="flex items-center gap-3">
             <img src="/images/profile.webp" alt="Eduardo Gouveia" width={64} height={64} loading="lazy" className="size-16 rounded-full object-cover border border-white/20" />
-            <div><p className="font-semibold text-white">Eduardo Gouveia</p><p className="mt-1 text-sm text-[#fbbf24]">Workana {workanaStats.level}</p></div>
+            <div><p className="font-semibold text-white">Eduardo Gouveia</p><p className="mt-1 text-sm text-[#17cfc0]">Workana {workanaStats.level}</p></div>
           </div>
         </div>
         <dl className="mt-8 grid grid-cols-1 sm:grid-cols-3 divide-y sm:divide-y-0 sm:divide-x divide-white/15 border-y border-white/15 py-3">
@@ -47,7 +47,7 @@ export default function AboutSection({ progress, onChapterClick }: {
         <div className="grid gap-5 md:grid-cols-3">
           {selectedReviews.map(review => (
             <figure key={review.author} className="rounded-xl border border-white/15 bg-black/30 p-5">
-              <p className="text-[#fbbf24] text-sm" aria-label={review.rating + " / 5"}>{"★".repeat(review.rating)}</p>
+              <p className="text-[#17cfc0] text-sm" aria-label={review.rating + " / 5"}>{"★".repeat(review.rating)}</p>
               <blockquote className="mt-3 text-sm leading-relaxed text-white/80">{review.text}</blockquote>
               <figcaption className="mt-5 border-t border-white/10 pt-4 text-sm">
                 <span className="font-semibold text-white">{review.author}</span>
@@ -57,7 +57,7 @@ export default function AboutSection({ progress, onChapterClick }: {
             </figure>
           ))}
         </div>
-        <WorkanaLink location="about_reviews" className="mt-5 inline-flex min-h-11 items-center text-sm text-[#fbbf24] underline underline-offset-4">
+        <WorkanaLink location="about_reviews" className="mt-5 inline-flex min-h-11 items-center text-sm text-[#17cfc0] underline underline-offset-4">
           {t(locale, "about.allReviews", { count: workanaStats.clientReviews })}
         </WorkanaLink>
       </div>
