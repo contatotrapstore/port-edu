@@ -449,6 +449,15 @@ export default function Experience({ onLoaded, onProgress }: ExperienceProps) {
       trackGesture(dy);
       target += dy * 0.0006;
       target = Math.max(0, Math.min(1, target));
+      // Rolagem contínua e rápida acumulava avanço durante o crossfade (nenhuma
+      // section "visível" ainda): o destino passava do alvo do capítulo seguinte e
+      // o snap direcional levava ao capítulo depois dele. Em telas grandes a grade
+      // de Projetos nem chegava a rolar. Um gesto vai, no máximo, até o capítulo
+      // vizinho ao de onde ele começou.
+      const base = gestureFrom >= 0 ? gestureFrom : nearestIdx(current);
+      const lo = chapterTargets[Math.max(0, base - 1)];
+      const hi = chapterTargets[Math.min(chapterTargets.length - 1, base + 1)];
+      target = Math.max(lo, Math.min(hi, target));
       lastInput = performance.now();
       lastDir = Math.sign(dy) || lastDir;
     };

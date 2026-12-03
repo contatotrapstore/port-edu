@@ -101,7 +101,7 @@ export default function Navbar({
             {t(locale, "nav.quote")}
           </Link>
         <button
-          className="flex flex-col gap-1.5 p-2"
+          className="flex min-h-11 min-w-11 flex-col items-center justify-center gap-1.5 p-2"
           onClick={() => setMenuOpen(!menuOpen)}
           aria-label="Menu"
         >
